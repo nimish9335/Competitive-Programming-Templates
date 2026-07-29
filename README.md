@@ -14,7 +14,7 @@
 
 # 📖 About
 
-Welcome to my **Competitive Programming Toolkit**.
+Welcome to  my **Competitive Programming Toolkit**.
 
 This repository serves as my personal collection of reusable templates, STL tricks, algorithms, utilities, and contest-specific concepts that I discover while solving problems on competitive programming platforms.
 
